@@ -1,5 +1,3 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://i.imgur.com/1f798e8.png" group-title="Ontario",Ici Radio-Canada Tele CBLFT-DT [Geo-blocked]
-https://rcavlive.akamaized.net/hls/live/704022/cancblft/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/373Y8Py.png" group-title="Ontario",Ici Radio-Canada Tele CBOFT-DT [Geo-blocked]
-https://rcavlive.akamaized.net/hls/live/664046/cancboft/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/xKXs6ER.png" group-title="Ontario",Legislative Assembly of Ontario (720p)
+https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8
