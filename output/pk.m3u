@@ -115,3 +115,5 @@ https://video.primexsports.com/suchnews/live/playlist.m3u8
 https://live.msnetworks.net/suno-news/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7qS6TcE.png" group-title="Pakistan",Ten Sports Pakistan (720p)
 https://live.msnetworks.net/ten-sports/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XBHvR5J.png" group-title="Pakistan",Zindagi TV (576p) [Not 24/7]
+https://5ad386ff92705.streamlock.net/live_transcoder/ngrp:zindagitv.stream_all/chunklist.m3u8
